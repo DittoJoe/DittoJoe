@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ..
 -->
 
-- I'm currently looking for work in Stockholm 💼
-- I studied Web Development at Le Wagon with a focus on Ruby on Rails 🛤 
-- I was the Lead Developer for ParkN, a web app to help you find the perfect park 🍃
+- I'm open to job opportunities in Stockholm 🫎
+- I'm currently studying UI/UX Design at Lexicon🖱️
+- I also studied Web Development at Le Wagon with a focus on fullstack development 🛤 
