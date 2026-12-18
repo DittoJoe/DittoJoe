@@ -15,6 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ..
 -->
 
-- I'm open to job opportunities in Stockholm 🫎
-- I'm currently studying UI/UX Design at Lexicon🖱️
-- I also studied Web Development at Le Wagon with a focus on fullstack development 🛤 
+- I'm open to job opportunities in Stockholm 💼
+- I'm currently studying UI/UX Design at Lexicon 🖥️
+- I also studied Web Development at Le Wagon with a focus on fullstack development 📚
